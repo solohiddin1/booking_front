@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookify - Multi-Service Booking Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="text-center py-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Book Services in Seconds</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Find and book sports, rentals, classes and more in your area</p>
+            
+            <!-- Search Bar -->
+            <div class="max-w-2xl mx-auto mt-8 relative">
+                <input type="text" placeholder="Search services, categories..." 
+                    class="w-full px-6 py-4 rounded-full border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent shadow-sm">
+                <button class="absolute right-2 top-2 bg-primary text-white px-6 py-2 rounded-full hover:bg-primary-dark transition">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="py-8">
+            <h2 class="text-2xl font-bold mb-6">Categories</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div class="category-card">
+                    <div class="icon bg-blue-100 text-blue-600">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <span>Sports</span>
+                </div>
+                <div class="category-card">
+                    <div class="icon bg-purple-100 text-purple-600">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <span>Rentals</span>
+                </div>
+                <div class="category-card">
+                    <div class="icon bg-green-100 text-green-600">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <span>Classes</span>
+                </div>
+                <div class="category-card">
+                    <div class="icon bg-yellow-100 text-yellow-600">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <span>Transport</span>
+                </div>
+                <div class="category-card">
+                    <div class="icon bg-red-100 text-red-600">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <span>Food</span>
+                </div>
+                <div class="category-card">
+                    <div class="icon bg-indigo-100 text-indigo-600">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <span>Wellness</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Services -->
+        <section class="py-8">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold">Popular Services</h2>
+                <a href="#" class="text-primary hover:underline">View all</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://static.photos/sport/640x360/1')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg">Tennis Court Rental</h3>
+                            <span class="text-primary font-bold">$25/hr</span>
+                        </div>
+                        <div class="flex items-center mt-2">
+                            <div class="stars text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-500 ml-2">(48)</span>
+                        </div>
+                        <a href="service-details.html" class="block mt-4 w-full bg-primary text-white py-2 rounded-lg hover:bg-primary-dark transition text-center">
+                            View Details
+                        </a>
+</div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://static.photos/education/640x360/2')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg">Yoga Class</h3>
+                            <span class="text-primary font-bold">$15/session</span>
+                        </div>
+                        <div class="flex items-center mt-2">
+                            <div class="stars text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="text-gray-500 ml-2">(32)</span>
+                        </div>
+                        <button class="mt-4 w-full bg-primary text-white py-2 rounded-lg hover:bg-primary-dark transition">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://static.photos/travel/640x360/3')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg">Apartment Rental</h3>
+                            <span class="text-primary font-bold">$80/night</span>
+                        </div>
+                        <div class="flex items-center mt-2">
+                            <div class="stars text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-500 ml-2">(124)</span>
+                        </div>
+                        <button class="mt-4 w-full bg-primary text-white py-2 rounded-lg hover:bg-primary-dark transition">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <custom-footer></custom-footer>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>

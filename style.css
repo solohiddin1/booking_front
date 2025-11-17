@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --secondary: #8b5cf6;
+    --text: #1f2937;
+    --text-light: #6b7280;
+    --bg: #f9fafb;
+    --card-bg: #ffffff;
+    --border: #e5e7eb;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color: var(--card-bg);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Category Cards */
+.category-card {
+    @apply flex flex-col items-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition cursor-pointer;
+}
+
+.category-card .icon {
+    @apply w-16 h-16 rounded-full flex items-center justify-center text-2xl mb-3;
+}
+
+/* Service Cards */
+.service-card {
+    @apply bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition;
+}
+
+.service-image {
+    @apply h-48 bg-cover bg-center;
+}
+
+/* Buttons */
+.btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-lg hover:bg-primary-dark transition;
+}
+
+a.block {
+    display: block;
+}
+.btn-secondary {
+    @apply bg-white text-primary border border-primary px-6 py-2 rounded-lg hover:bg-gray-50 transition;
+}
+
+/* Forms */
+.input-field {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+}
+
+/* Utility Classes */
+.rounded-xl {
+    border-radius: 12px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+    .service-card {
+        @apply w-full;
+    }
+}
